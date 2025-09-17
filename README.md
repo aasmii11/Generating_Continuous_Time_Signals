@@ -8,7 +8,7 @@ Each signal is plotted and saved as a figure.
 ## 1. Unit Impulse δ(t)
 - Definition: δ(t) = 0 for all t ≠ 0, and "infinite" at t=0 with total area 1.  
 - Approximation in MATLAB: represented as a single spike at t=0.  
-![Unit Impulse](figures/impulse_signal.png)
+![Unit Impulse](Figures/impulse_signal.png)
 
 ---
 
@@ -17,7 +17,7 @@ Each signal is plotted and saved as a figure.
   u(t) = 0 for t < 0,  
   u(t) = 1 for t ≥ 0.  
 - Acts like a switch that turns a signal "on" at t=0.  
-![Unit Step](figures/unit_step.png)
+![Unit Step](Figures/unit_step.png)
 
 ---
 
@@ -26,7 +26,7 @@ Each signal is plotted and saved as a figure.
   r(t) = 0 for t < 0,  
   r(t) = t for t ≥ 0.  
 - A tilted version of the step; grows linearly with time.  
-![Unit Ramp](figures/unit_ramp.png)
+![Unit Ramp](Figures/unit_ramp.png)
 
 ---
 
@@ -35,7 +35,7 @@ Each signal is plotted and saved as a figure.
   - If a > 0 → signal grows.  
   - If a < 0 → signal decays.  
 - Example shown: a = -0.5 (decaying exponential).  
-![Exponential Signal](figures/exponential_signal.png)
+![Exponential Signal](Figures/exponential_signal.png)
 
 ---
 
@@ -45,7 +45,7 @@ Each signal is plotted and saved as a figure.
   sgn(t) = 0 for t = 0,  
   sgn(t) = +1 for t > 0.  
 - Indicates the sign of time.  
-![Signum Signal](figures/signum_signal.png)
+![Signum Signal](Figures/signum_signal.png)
 
 ---
 
@@ -53,7 +53,7 @@ Each signal is plotted and saved as a figure.
 - Definition: sinc(t) = sin(πt) / (πt), with sinc(0) = 1.  
 - Central peak at t=0 with oscillating side lobes.  
 - Fundamental in Fourier analysis and sampling theory.  
-![Sinc Function](figures/sinc_signal.png)
+![Sinc Function](Figures/sinc_signal.png)
 
 ---
 
@@ -61,5 +61,5 @@ Each signal is plotted and saved as a figure.
 - All signals use the common time axis `t = -10:0.01:10`.  
 - Figures were saved automatically from MATLAB using:  
   ```matlab
-  exportgraphics(gcf, 'figures/filename.png','Resolution',300);
+  exportgraphics(gcf, 'Figures/filename.png','Resolution',300);
 
