@@ -1,4 +1,3 @@
-
 % Task 1: Continuous-Time Signals
 % Common time axis
 t = -10:0.01:10;   % time axis from -10 to 10
